@@ -1,0 +1,34 @@
+{
+  "name": "qa-lacrei-saude",
+  "version": "1.0.0",
+  "description": "Desafio Técnico de QA da Lacrei Saúde: testes funcionais em Gherkin e automação com Cypress + Cucumber",
+  "private": true,
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run --env tags=\"@automatizado and not @rascunho and not @cria-conta\"",
+    "test:local": "cypress run --env tags=\"@automatizado and not @rascunho\"",
+    "test:rascunhos": "cypress run --env tags=\"@rascunho\""
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^15.18.0",
+    "esbuild": "^0.25.0"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": [
+      "cypress/support/step_definitions/**/*.js"
+    ],
+    "json": {
+      "enabled": true,
+      "output": "reports/cucumber-report.json"
+    },
+    "html": {
+      "enabled": true,
+      "output": "reports/cucumber-report.html"
+    }
+  }
+}
