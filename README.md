@@ -10,7 +10,7 @@ Testes funcionais (manuais e automatizados) da plataforma **Lacrei Saúde** (ár
 
 ## Documentação pública no Notion
 
-**Link:** `(https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe)`
+**Link:** [Documentação no Notion](https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe)
 
 A documentação está organizada em uma página principal com:
 
