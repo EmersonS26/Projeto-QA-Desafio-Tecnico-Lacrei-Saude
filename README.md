@@ -26,6 +26,29 @@ A documentação está organizada em uma página principal com:
 | **Evidências de Execução Manual** | Prints e vídeos organizados por fluxo e plataforma |
 | **Uso de IA e Refatoração** | Registro aberto do uso de IA (resumido na seção abaixo) |
 
+## 🧰 Ferramentas e Tecnologias
+
+<div align="center">
+
+### 🧪 Testes e automação
+<img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" />
+<img src="https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber" />
+<img src="https://img.shields.io/badge/Gherkin-5BAF4F?style=for-the-badge&logo=cucumber&logoColor=white" alt="Gherkin" />
+
+### ⚙️ Desenvolvimento e CI
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+
+### 🤖 IA e documentação
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+
+</div>
+
+> **Nota:** os badges representam ferramentas e tecnologias documentadas neste projeto. O GitHub Copilot não foi incluído porque seu uso neste repositório ainda não está registrado.
+
 ## Estrutura do repositório
 
 ```
