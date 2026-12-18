@@ -125,7 +125,7 @@ O workflow `.github/workflows/cypress.yml` roda a suíte em cada `push` na `main
 
 Os relatórios do Cucumber e os screenshots de falha ficam como artefatos da execução.
 
-**Última execução do pipeline:** `COLE_AQUI_O_LINK_DA_EXECUCAO`
+**Última execução do pipeline:** `[COLE_AQUI_O_LINK_DA_EXECUCAO](https://github.com/EmersonS26/qa-lacrei-saude/actions/runs/50399101342)`
 
 ## Checklist de segurança aplicado
 
