@@ -6,11 +6,11 @@
   "engines": {
     "node": ">=20.12.0"
   },
-  "scripts": {
+    "scripts": {
     "cy:open": "cypress open",
-    "test": "cypress run --env tags=\"@automatizado and not @rascunho and not @cria-conta\"",
-    "test:local": "cypress run --env tags=\"@automatizado and not @rascunho\"",
-    "test:rascunhos": "cypress run --env tags=\"@rascunho\""
+    "test": "cypress run --expose tags=\"@automatizado and not @rascunho and not @cria-conta\"",
+    "test:local": "cypress run --expose tags=\"@automatizado and not @rascunho\"",
+    "test:rascunhos": "cypress run --expose tags=\"@rascunho\""
   },
   "devDependencies": {
     "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
