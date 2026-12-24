@@ -1,33 +1,35 @@
 # Evidências de Testes
 
-Esta pasta reúne as evidências reais das atividades executadas no desafio QA da Lacrei Saúde.
+Nesta pasta vou reunir os registros dos testes que realizei durante o desafio da Lacrei Saúde. A ideia é deixar documentado o que foi testado e os resultados que observei.
 
-## O que adicionar
+## Organização dos arquivos
 
-Inclua capturas de tela, relatórios ou outros registros que comprovem as atividades realizadas. Organize os arquivos por tipo de teste, por exemplo:
+Vou separar as evidências por tipo de atividade:
 
-- `manual-desktop/` — evidências dos cenários manuais em Desktop.
-- `manual-mobile/` — evidências dos cenários CT01–CT06 executados manualmente em Mobile.
-- `acessibilidade/` — verificações e observações de acessibilidade.
-- `bugs/` — registros dos comportamentos identificados como defeito ou oportunidade de melhoria.
-- `automacao/` — relatórios, screenshots e resultados da automação Cypress.
-- `ci-cd/` — execuções relevantes do GitHub Actions.
+- `manual-desktop/` — prints dos testes manuais realizados no Desktop.
+- `manual-mobile/` — prints dos testes manuais realizados no Mobile (CT01 a CT06).
+- `acessibilidade/` — registros das verificações de acessibilidade.
+- `bugs/` — evidências dos problemas e pontos de melhoria que identifiquei.
+- `automacao/` — relatórios e capturas das execuções dos testes com Cypress.
+- `ci-cd/` — registros das execuções do GitHub Actions.
 
-## Padrão sugerido para nomes
+## Como vou nomear os arquivos
 
-Use nomes claros e relacionados ao caso de teste, por exemplo:
+Para facilitar a identificação, vou usar nomes que indiquem o teste ou a atividade relacionada. Alguns exemplos:
 
 - `CT01-desktop-passo-01.png`
 - `CT01-mobile-resultado.png`
 - `BUG01-comportamento-observado.png`
 - `cypress-relatorio-execucao.png`
 
-## Cuidados
+## Alguns cuidados
 
-- Adicione somente evidências de atividades realmente executadas.
-- Não marque um cenário como aprovado apenas porque existe uma captura de tela; registre o resultado de acordo com o que foi observado.
-- Oculte dados pessoais, credenciais, tokens, e-mails e qualquer informação sensível antes de publicar.
-- Não inclua dados reais de usuários. Prefira dados fictícios ou devidamente anonimizados.
-- Para cada evidência, informe no nome do arquivo ou na documentação relacionada o caso de teste, o ambiente e o resultado.
+- Vou adicionar somente registros de atividades que realmente executei.
+- Os resultados serão registrados de acordo com o que observei durante os testes.
+- Antes de publicar, vou ocultar qualquer dado pessoal ou informação sensível, como e-mails, credenciais e tokens.
+- Quando necessário, vou utilizar dados fictícios ou anonimizados.
+- Sempre que possível, cada arquivo terá uma identificação do caso de teste, do ambiente utilizado e do resultado.
 
-> Esta pasta foi criada para receber as evidências. Os arquivos de execução serão adicionados posteriormente.
+---
+
+A pasta já está criada. Vou adicionar as evidências conforme organizar os registros de cada atividade.
