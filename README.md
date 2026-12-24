@@ -49,8 +49,6 @@ A documentação está organizada em uma página principal com:
 
 </div>
 
-> **Nota:** os badges representam ferramentas e tecnologias documentadas neste projeto. O GitHub Copilot não foi incluído porque seu uso neste repositório ainda não está registrado.
-
 ## Estrutura do repositório
 
 ```
@@ -150,7 +148,7 @@ O workflow `.github/workflows/cypress.yml` roda a suíte em cada `push` na `main
 
 Os relatórios do Cucumber e os screenshots de falha ficam como artefatos da execução.
 
-**Última execução do pipeline:** https://github.com/EmersonS26/qa-lacrei-saude/actions/runs/50399101342
+**Última execução do pipeline:** https://github.com/EmersonS26/Projeto-QA-Desafio-Tecnico-Lacrei-Saude/actions/runs/50399101342
 
 ## Checklist de segurança aplicado
 
@@ -204,27 +202,21 @@ git push origin main
 **6. Registrar**
 - Abra uma issue descrevendo a falha, a causa e a correção.
 
-## Uso de IA e Refatoração
+## Uso de IA no projeto
 
-O uso de IA é permitido pelo desafio. Este projeto usou **Claude (Anthropic)** e, em um projeto anterior de portfólio, **ChatGPT**. Nenhuma credencial ou dado pessoal real foi inserido em prompts (LGPD).
+Usei o Claude como apoio durante o desenvolvimento, principalmente para organizar a documentação, tirar dúvidas sobre Gherkin e montar uma primeira versão da estrutura do Cypress e do workflow do GitHub Actions. Também usei as sugestões como ponto de partida para descrever alguns bugs.
 
-**Onde a IA foi usada**
-- Sugestão da estrutura do Notion (bancos de dados e páginas) e criação inicial por conector.
-- Orientação sobre Gherkin e revisão dos cenários escritos por mim.
-- Geração do esqueleto do repositório (configuração do Cypress + Cucumber, workflow e README).
-- Redação inicial de sugestões de melhoria para os bugs.
+A execução dos testes manuais, as capturas de tela, a observação dos comportamentos da plataforma e a identificação dos problemas foram feitas por mim.
 
-**O que foi feito sem IA**
-- Toda a execução manual no staging, prints, observação dos comportamentos e identificação dos bugs.
+Nem todas as sugestões funcionaram como esperado. Alguns exemplos:
 
-**Falhas e limitações da IA (registro honesto)**
-- **Seletores não validados:** o código da automação foi escrito sem acesso ao staging; os seletores por texto são suposições e precisam de validação.
-- **Diagnóstico errado inicial:** a IA classificou o bug de redefinição de senha como "intermitente (2 de 3 tentativas)". Ao observar com calma, constatei que a tela de "link expirado" aparece por cerca de meio segundo e o sistema redireciona para "Senha alterada com sucesso!"; o diagnóstico foi corrigido.
-- **Falso bug:** a IA tratou como possível defeito o cursor piscando nas opções do pós-cadastro; era o modo de navegação por cursor do Chrome (`F7`).
-- **Cobertura excessiva no planejamento:** a IA sugeriu mais casos do que o escopo pedia; reduzi para os três fluxos do desafio.
-- **Registro de bug sem sustentação:** um bug de "login recusado" foi registrado a partir de um teste isolado e não se reproduziu; removi do relatório.
+- **Seletores:** como não tinha acesso ao staging durante parte do desenvolvimento da automação, alguns seletores foram escritos com base nos textos esperados da página. Eles ainda precisam ser conferidos no ambiente.
+- **Recuperação de senha:** uma primeira análise tratou o comportamento como intermitente. Ao observar melhor, percebi que a tela de link expirado aparece por um instante antes do redirecionamento para a mensagem de senha alterada com sucesso.
+- **Cursor no pós-cadastro:** o cursor piscando nas opções parecia um possível defeito, mas era o modo de navegação por cursor do Chrome (`F7`).
+- **Escopo dos testes:** a primeira sugestão incluía mais cenários do que o desafio precisava. Ajustei o planejamento para manter o foco nos três fluxos solicitados.
+- **Login:** cheguei a registrar um possível problema de login após um teste isolado, mas não consegui reproduzi-lo nas tentativas seguintes e retirei esse registro.
 
-**Como refatorei:** ajustei os cenários Gherkin ao comportamento real observado, separei o que é manual do que é automatizável (`@manual`, `@automatizado`, `@rascunho`) e centralizei os seletores em `cypress/support/helpers.js` para facilitar a correção.
+Depois dessas revisões, ajustei os cenários Gherkin ao que observei na plataforma, separei os testes manuais dos automatizados e deixei os seletores centralizados em `cypress/support/helpers.js` para facilitar futuras alterações.
 
 ## Limitações conhecidas
 
