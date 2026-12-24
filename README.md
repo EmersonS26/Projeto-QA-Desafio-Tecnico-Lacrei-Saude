@@ -6,14 +6,13 @@ Testes funcionais (manuais e automatizados) da plataforma **Lacrei Saúde** (ár
 2. **Busca** de pessoa profissional → contatar pessoa profissional
 3. **Recuperação de senha** (fluxo completo de "esqueci minha senha")
 
-> **Status do projeto:** em andamento. Seis casos de teste manuais foram executados em Desktop e documentados no Notion (veja `docs/mapa-de-testes.md`); a automação é um primeiro rascunho (veja [Limitações conhecidas](#limitações-conhecidas)).
+> **Status do projeto:** em andamento. Os seis casos CT01–CT06 foram executados manualmente em Desktop e Mobile e documentados no Notion (veja `docs/mapa-de-testes.md`). A automação Cypress deste repositório tem foco nos cenários Desktop; os cenários Mobile não são executados pela pipeline.
 
 ## Documentação pública no Notion
 
-**Link:** [Documentação no Notion](https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe)
+**Link principal:** [Documentação no Notion](https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe)
 
-**Link:** [Documentação no Notion - Link 2](https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe](https://lunar-sternum-049.notion.site/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe?source=copy_link
-)
+**Link alternativo:** [Abrir documentação no Notion](https://lunar-sternum-049.notion.site/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe?pvs=74)
 
 A documentação está organizada em uma página principal com:
 
@@ -84,8 +83,8 @@ A documentação está organizada em uma página principal com:
 **Pré-requisitos:** Node.js 20.12 ou superior, Git e navegador Chrome.
 
 ```bash
-git clone https://github.com/EmersonS26/qa-lacrei-saude.git
-cd qa-lacrei-saude
+git clone https://github.com/EmersonS26/Projeto-QA-Desafio-Tecnico-Lacrei-Saude.git
+cd Projeto-QA-Desafio-Tecnico-Lacrei-Saude
 npm install
 ```
 
@@ -233,4 +232,4 @@ O uso de IA é permitido pelo desafio. Este projeto usou **Claude (Anthropic)** 
 - Os seletores e textos marcados com `TODO` precisam ser validados no staging.
 - Cenários `@rascunho` já foram executados manualmente (quando indicado), mas a automação ainda não foi validada no staging.
 - O staging só fica disponível de 14 a 18/12/2026; depois disso, a execução do pipeline depende do ambiente.
-- Cobertura em **Mobile** é manual.
+- **Mobile:** os seis casos CT01–CT06 foram executados manualmente. A automação Cypress deste repositório tem foco nos cenários Desktop; os cenários Mobile não são executados pela pipeline. Consulte o Notion para os resultados individuais.
