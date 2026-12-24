@@ -10,7 +10,7 @@ Relaciona cada caso do banco **Casos de Teste** (Notion) aos cenários Gherkin d
 | CT02 | Cadastro com dados inválidos (e-mail) | Cadastro | Negativo | `cadastro.feature` | Manual + automação | Passou | Executado (resultado no Notion) |
 | CT03 | Busca de pessoa profissional de saúde | Busca | Positivo e negativo | `busca-contato.feature` | Manual (automação em rascunho) | Passou | Executado (resultado no Notion) |
 | CT04 | Confirmação de agendamento (contatar profissional) | Contato | Negativo | `contato-profissional.feature` | Manual (depende de SMS) | Passou | Executado (resultado no Notion) |
-| CT05 | Recuperação de senha | Recuperação de senha | Positivo | `recuperacao-senha.feature` | Manual | Passou (com bug 1) | A executar |
+| CT05 | Recuperação de senha | Recuperação de senha | Positivo | `recuperacao-senha.feature` | Manual | Passou (com bug 1) | Executado (resultado no Notion) |
 | CT06 | Recuperação de senha com dados inválidos | Recuperação de senha | Negativo | `recuperacao-senha.feature` | Manual | Passou | Executado (resultado no Notion) |
 
 > **Execução Mobile:** CT01–CT06 foram executados manualmente. A automação Cypress tem foco no Desktop; nenhum resultado Mobile deve ser interpretado como execução da pipeline. Os resultados individuais permanecem registrados no banco de casos do Notion.
